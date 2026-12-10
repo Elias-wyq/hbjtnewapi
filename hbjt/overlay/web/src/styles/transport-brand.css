@@ -1,0 +1,25 @@
+/* Hubei Communications Investment visual identity. User-selected themes remain available. */
+.traffic-hero {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 6%, var(--background)), var(--background) 55%, color-mix(in srgb, #08a7b7 7%, var(--background)));
+}
+.traffic-network {
+  background: radial-gradient(ellipse at 70% 30%, #195281 0%, #143473 45%, #0c234d 100%);
+}
+.traffic-auth {
+  background: radial-gradient(ellipse at 12% 20%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 55%), linear-gradient(135deg, var(--background), color-mix(in srgb, #08a7b7 5%, var(--background)));
+}
+.traffic-auth::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 64px 64px;
+  opacity: 0.25;
+  mask-image: linear-gradient(120deg, #000, transparent 70%);
+}
+.dark img[src$='/hbjt-symbol.svg']:not(.footer-brand-logo) {
+  background: #fff;
+  border-radius: 50%;
+  padding: 2px;
+}

@@ -1,0 +1,26 @@
+# Production data and deployment state
+runtime/
+backups/
+deploy/.deployment.lock
+runtime/service.env
+
+# SQLite files and logs
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# Local build and test output
+artifacts/
+preview/
+.cache/
+tmp/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
