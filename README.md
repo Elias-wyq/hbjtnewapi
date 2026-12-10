@@ -15,6 +15,8 @@
 
 `runtime/data/one-api.db` 是生产主数据库。`logs/` 和 SQLite 的 `-wal`、`-shm` 文件也属于运行数据。`runtime/` 和 `backups/` 不应提交到 GitHub。
 
+表结构、使用日志查询、在线备份及恢复流程见 [数据库说明](DATABASE.md)。
+
 ## 部署前检查
 
 在目标服务器安装 Docker，并确保当前账号可以执行 Docker 命令。迁移需要 `sudo` 或等效的 Docker 管理权限。先确认旧服务的数据库目录和容器挂载关系。
